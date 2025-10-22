@@ -1,0 +1,33 @@
+# Core
+streamlit
+fastapi
+uvicorn
+pydantic
+python-dotenv
+python-multipart
+requests
+
+# Data processing
+pandas
+numpy
+scipy
+scikit-learn
+
+# Visualization
+matplotlib
+plotly
+altair
+Pillow
+
+# Web/API utils
+Jinja2
+starlette
+tornado
+websockets
+
+# Utility packages
+click
+joblib
+tenacity
+typing-extensions
+tzdata
